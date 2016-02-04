@@ -17,10 +17,12 @@ First, a warning: Don't rename any of the worksheets, column headers, or change 
 #### Configuration
 
 ##### Worksheets
+
 Callings sheets
 * *Callings - Pending*: Callings and releases that are in progress
 * *Callings - Current*: Members and the callings they're currently serving in. After a member's calling is complete in the *Callings - Pending* sheet, it will be moved to this until a release is considered.
 * *Callings - Archive*: Members who have been released from callings are on this worksheet
+
 Configuration sheets
 * *Members*: A list of stake/ward members that is used to populate the drop-down lists in the Member Name column on the *Callings - Pending* worksheet.
 * *Units*: A list of wards/branches in a stake, available only in the stake version of callings-tracker.
@@ -48,9 +50,5 @@ Configuration sheets
 5. Press Ctrl-A to select all of the code
 6. Press Ctrl-V to replace the code with what you copied to the clipboard in step #1
 7. Press Ctrl-S to save *Cods.gs*
-8. Click *Resources* -> *Current project's triggers*
-9. Make sure the rows in the table match the following (use the *Add a new trigger* link to add a new row):
-  * *onChange* | *From spreadsheet* | *On change*
-  * *onEdit* | *From spreadsheet* | *On edit*
-10. Click the *Save* button
+8. Click the *Save* button
 
