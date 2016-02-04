@@ -1,4 +1,5 @@
-# callings-tracker
+# Callings Tracker
+Callings Tracker helps LDS stake leaders plan calling changes using Google Sheets.
 
 #### Getting started
 1. Open the [stake](https://docs.google.com/spreadsheets/d/1k3iGCz325Do2RDib01NN1CUL5R8CoUL3oYV0JgwObCs/copy) or ward (in progress) version of callings-tracker
