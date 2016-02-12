@@ -2,7 +2,7 @@
 Callings Tracker helps LDS stake leaders plan calling changes using Google Sheets.
 
 #### Getting started
-1. Open the [stake](https://docs.google.com/spreadsheets/d/1CWUu-XEXrz-fkLdGjZZHsh2vyTyarswFjFzXUQHkeAA/copy) or ward (in progress) version of callings-tracker
+1. Open the [stake](https://docs.google.com/spreadsheets/d/1SS4WXPKLQx0fkNj12b69NWHHUgAcC7Jv0r7tIQorBtk/copy) or [ward](https://docs.google.com/spreadsheets/d/1_KtnkXRDr7UfOhU88SzvkMnq8aTZ2qfENwVPdMC1nWc/copy) version of callings-tracker
 2. Click the *Make a copy* button, and then your copy opens in Google Spreadsheets
 3. Rename it if desired
 4. Click *Callings*->*Setup*->*Create triggers*, which should cause an *Authorization Required* box to appear
