@@ -1,7 +1,7 @@
 # Callings Tracker
 Callings Tracker helps LDS stake leaders plan calling changes using Google Sheets.
 
-#### Getting started
+#### Getting your copy
 1. Open the <a href="https://docs.google.com/spreadsheets/d/1eHhEVWkbiueICvgWoZmq8K6mnH5vSsA160PYAHlAjXA/copy" target="_blank">stake</a> or <a href="https://docs.google.com/spreadsheets/d/1ryGY4v-5QcE2HZzyznKVY_SKJs2BFCWAdLyxV8LW-CY/copy" target="_blank">ward</a> version of callings-tracker
 2. Click the *Make a copy* button, and then your copy opens in Google Spreadsheets
 3. Rename it if desired
@@ -11,10 +11,25 @@ Callings Tracker helps LDS stake leaders plan calling changes using Google Sheet
 7. Click *Yes* when prompted to create and run triggers as yourself
 8. After you've been notified the triggers have been created, click the *Ok* button to start using the spreadsheet
 
-#### Using
-First, a warning: Don't rename any of the worksheets, column headers, or change which rows are frozen. This will cause things to break. Maybe in the future version of callings-tracker it will be more resilient, but not so in this version.
-
 #### Configuration
+First, a warning: Don't rename any of the worksheets, column headers, or change which rows are frozen. This will cause things to break. Maybe in the future version of callings-tracker it will be more resilient, but not so in this version. Now, with that out of the way, here's what you should do to configure Callings Tracker for your stake/ward/branch:
+
+##### Add members
+There isn't an automated way yet to do this yet, but I hope to make one at some point. Also note that this method retrieves preferred names rather than full names.
+
+1. Copy and paste the table from https://beta.lds.org/mls/mbr/records/member-list?lang=eng into Excel
+2. Remove everything except the *Name*, *Age*, and *Unit* (stakes only)
+3. Remove any rows where the value in the *Name* column begins with an asterisk
+4. Insert a new column between the remaining columns, and name it *Age Range*
+5. Set the top cell in the new column to this formula: `=IF(C2>=18, "adult", IF(C2>=12, "youth", "child"))`
+6. Copy the formula down through the remaining rows on the worksheet
+7. Copy the *Name*, *Age Range*, and *Unit* (stakes only) columns to the clipboard, omitting the column headers
+8. Paste them into the *Members* sheet in Callings Tracker
+9. Move or remove any values in the *Force names* column
+10. Select the *Callings*->*Format member list* menu item and ensure that the names that appear in the *Lookup names* column are what you want to see in member pick lists
+
+##### Add units (stakes only)
+(add content here)
 
 ##### Worksheets
 
