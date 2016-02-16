@@ -36,10 +36,10 @@ Configuration sheets
 * *Organize callings*: Sorts each callings sheet, then moves each row to the right sheet depending on its status
 * *Update calling status*: Forces the statuses of callings on the Pending and Current sheets to be updated. Use this if status didn't update automatically on one or more callings.
 * *Format member list*: Updates the *Lookup name* column in the *Members* sheet. Use this after updating the member information in the same sheet.
-* *Sheet*->*Reload configuration*: Updates drop-down lists in configuration sheets and then stores the information for use in drop-down lists in the callings sheets
-* *Sheet*->*Show/hide configuration sheets*: Toggles display of configuration sheets
-* *Sheet*->*Create triggers*: Creates triggers that automatically update the calling sheets as they're being edited
-* *Sheet*->*Remove triggers*: Remove triggers so that they can be re-created by another person
+* *Setup*->*Reload configuration*: Updates drop-down lists in configuration sheets and then stores the information for use in drop-down lists in the callings sheets
+* *Setup*->*Show/hide configuration sheets*: Toggles display of configuration sheets
+* *Setup*->*Create triggers*: Creates triggers that automatically update the calling sheets as they're being edited
+* *Setup*->*Remove triggers*: Remove triggers so that they can be re-created by another person
 * *About*: Shows information about Callings Tracker
 
 #### Updating an existing spreadsheet
