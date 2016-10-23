@@ -21,7 +21,7 @@ There isn't an automated way yet to do this yet, but I hope to make one at some 
 2. Remove everything except the *Name*, *Age*, and *Unit* (stakes only)
 3. Remove any rows where the value in the *Name* column begins with an asterisk
 4. Insert a new column between the remaining columns, and name it *Age Range*
-5. Set the top cell in the new column to this formula (assuming column C is the *Age* column): `=IF(C2>=18, "adult", IF(C2>=12, "youth", "child"))`
+5. Set the top cell in the new column to this formula (assuming column B is the *Age* column): `=IF(B2>=18, "adult", IF(B2>=12, "youth", "child"))`
 6. Copy the formula down through the remaining rows on the worksheet
 7. Copy the *Name*, *Age Range*, and *Unit* (stakes only) columns to the clipboard, omitting the column headers
 8. Paste them into the *Members* sheet in Callings Tracker
